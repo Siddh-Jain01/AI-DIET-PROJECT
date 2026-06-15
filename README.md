@@ -1,37 +1,42 @@
-# 🥗 AI-Powered Personalized Diet Consultant (NutriAI)
+# 🥗 NutriAI – AI-Powered Personalized Diet Consultant
 
-An intelligent web-based diet consultation platform that provides personalized nutrition recommendations, BMI analysis, meal planning, and health tracking using Artificial Intelligence.
+> **Transforming Nutrition Through Artificial Intelligence**
 
-ai-diet-consultant : https://ai-diet-consultant-liart.vercel.app
+NutriAI is an intelligent full-stack healthcare platform that provides personalized dietary guidance using Artificial Intelligence. It helps users make informed nutritional decisions by analyzing their health profile, lifestyle, and fitness goals to generate customized meal plans and health recommendations.
 
-## 📌 Overview
-
-NutriAI is a full-stack AI-powered healthcare application designed to help users maintain a healthy lifestyle through personalized dietary guidance. The platform analyzes user health data such as age, height, weight, activity level, dietary preferences, allergies, and fitness goals to generate customized meal plans and nutritional recommendations.
-
-The project bridges the gap between professional diet consultation and everyday users by providing affordable, accessible, and intelligent dietary assistance.
+🌐 **Live Demo:** https://ai-diet-consultant-liart.vercel.app
 
 ---
 
-## 🚀 Features
+## 📖 About the Project
+
+Maintaining a healthy lifestyle often requires professional dietary guidance, which can be expensive and inaccessible to many individuals. NutriAI bridges this gap by offering affordable, accessible, and AI-driven nutrition consultation through an interactive web application.
+
+The system evaluates user information such as age, height, weight, activity level, dietary preferences, allergies, and fitness goals to provide personalized recommendations that promote healthier living.
+
+---
+
+## ✨ Key Features
 
 ### 👤 User Management
 
-* User Registration & Authentication
-* Secure Login System
+* Secure User Registration & Authentication
 * Personalized User Profiles
+* User-Specific Health Records
 
 ### 📊 Health Analysis
 
-* BMI Calculation
+* Automatic BMI Calculation
 * Health Status Assessment
-* Nutrition Requirement Analysis
+* Nutritional Requirement Analysis
+* Goal-Oriented Health Insights
 
 ### 🤖 AI-Powered Recommendations
 
 * Personalized Diet Plans
-* AI Nutrition Assistant
-* Intelligent Meal Suggestions
-* Context-Aware Dietary Guidance
+* Intelligent Nutrition Assistant
+* Context-Aware Dietary Suggestions
+* AI-Based Meal Recommendations
 
 ### 🍽️ Meal Planning
 
@@ -43,27 +48,25 @@ The project bridges the gap between professional diet consultation and everyday 
 ### 📈 Progress Tracking
 
 * Weight Monitoring
-* Goal Tracking
-* Health Progress Analytics
-* Historical Records Management
+* Fitness Goal Tracking
+* Historical Health Records
+* Progress Analytics Dashboard
 
 ---
 
 ## 🏗️ System Architecture
 
-```text
 User
-  ↓
+↓
 React Frontend
-  ↓
+↓
 Flask Backend APIs
-  ↓
+↓
 PostgreSQL Database
-  ↓
-AI Engine (OpenAI/Gemini)
-  ↓
+↓
+OpenAI/Gemini AI Engine
+↓
 Personalized Diet Recommendations
-```
 
 ---
 
@@ -76,6 +79,7 @@ Personalized Diet Recommendations
 * JavaScript
 * HTML5
 * CSS3
+* Vite
 
 ### Backend
 
@@ -92,84 +96,84 @@ Personalized Diet Recommendations
 
 ### Deployment
 
-* Backend => Render Cloud Platform
-* Frontend => vercel Platfrom
+* Frontend: Vercel
+* Backend: Render
+
 ---
 
 ## 📂 Project Modules
 
-### 1. Landing Page
+### 🏠 Landing Page
 
-Interactive homepage introducing NutriAI and its core features.
+Interactive homepage introducing NutriAI and its capabilities.
 
-### 2. Registration System
+### 📝 Registration System
 
-Multi-step registration process for collecting detailed user information.
+Multi-step registration process for collecting health and dietary information.
 
-### 3. User Dashboard
+### 📊 User Dashboard
 
-Centralized dashboard displaying health insights and recommendations.
+Centralized dashboard displaying personalized recommendations and insights.
 
-### 4. Profile Management
+### 👤 Profile Management
 
 Manage personal details, dietary preferences, allergies, and fitness goals.
 
-### 5. BMI Calculator
+### ⚖️ BMI Calculator
 
-Automatically calculates Body Mass Index and health category.
+Automatically calculates Body Mass Index and categorizes health status.
 
-### 6. AI Assistant
+### 💬 AI Nutrition Assistant
 
-Chat-based nutrition assistant for answering diet and health-related queries.
+Chat-based assistant that answers nutrition and health-related queries.
 
-### 7. Weekly Meal Planner
+### 📅 Weekly Meal Planner
 
-Generates customized weekly meal schedules based on user goals.
+Generates customized meal schedules tailored to individual goals.
 
 ---
 
-## 🔍 Problems Solved
+## 🔍 Problems Addressed
 
-* Lack of personalized diet recommendations
-* Limited access to nutrition experts
+* Lack of personalized nutrition recommendations
+* Limited access to professional dieticians
 * Complex nutritional calculations
-* Lack of progress monitoring
-* Time-consuming manual diet planning
-* Growing lifestyle-related health issues
+* Difficulty tracking health progress
+* Time-consuming manual meal planning
+* Increasing lifestyle-related health concerns
 
 ---
 
 ## 🎯 Objectives
 
 * Provide personalized nutritional guidance
-* Generate AI-powered diet plans
-* Calculate BMI automatically
-* Track user progress efficiently
-* Store user data securely
-* Promote healthier lifestyle choices
-* Make nutrition consultation affordable and accessible
+* Generate AI-powered diet recommendations
+* Automate BMI calculations
+* Track health progress effectively
+* Securely manage user data
+* Encourage healthier lifestyle choices
+* Make diet consultation affordable and accessible
 
 ---
-
 
 ## 🔮 Future Enhancements
 
-* Android & iOS Mobile App
-* Smartwatch Integration
-* Food Image Recognition
-* Voice-Based AI Assistant
-* Real-Time Health Monitoring
-* Personalized Workout Plans
-* Dietician Consultation Integration
-* Multilingual Support
-* Grocery List Generation
-* Advanced Health Analytics
+* 📱 Android & iOS Mobile Applications
+* ⌚ Smartwatch Integration
+* 📷 Food Image Recognition
+* 🎙️ Voice-Based AI Assistant
+* ❤️ Real-Time Health Monitoring
+* 🏋️ Personalized Workout Plans
+* 👨‍⚕️ Dietician Consultation Support
+* 🌍 Multilingual Support
+* 🛒 Grocery List Generation
+* 📊 Advanced Health Analytics
 
 ---
 
-## ⚙️ Installation
+## ⚙️ Installation & Setup
 
-### Clone Repository
+### Clone the Repository
 
 ```bash
 git clone https://github.com/your-username/ai-diet-consultant.git
@@ -202,10 +206,37 @@ npm run dev
 
 ---
 
+## 🚀 Running the Application
+
+Frontend:
+
+```bash
+npm run dev
+```
+
+Backend:
+
+```bash
+python app.py
+```
+
+---
+
 ## 👨‍💻 Author
 
-**Adarsh Kumar Thakur**
-B.Tech (Hons) CSE - Data Analytics
+### Siddh Jain
+
+**B.Tech (Hons) CSE – Data Analytics**
 SAGE University, Bhopal
 
-o provide personalized nutrition and healthcare recommendations.
+> Passionate about leveraging Artificial Intelligence to provide accessible, personalized healthcare and nutrition solutions for everyone.
+
+---
+
+## 📄 License
+
+This project is developed for educational and research purposes. Feel free to use and enhance it with proper attribution.
+
+---
+
+⭐ If you found this project useful, consider giving it a star on GitHub!
